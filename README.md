@@ -16,7 +16,7 @@ Together with a series of Robot Framework test suites, it serves as a playground
 
 ### Run in a GitHub Codespace (recommended)
 
-Click the button below to open this lab in a fully configured VS Code environment in the browser — Checkmk, Robot Framework, Firefox, and a VNC desktop included, no local installation needed:
+Click the button below to open this lab in a fully configured VS Code environment in the browser (no local installation needed):
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/robotmk/lab-cmk12-2026)
 
@@ -59,6 +59,6 @@ Also try the other [RF example suites](https://github.com/elabit/robotmk-starter
 >
 > **This repository is automatically synced from [elabit/robotmk-starter](https://github.com/elabit/robotmk-starter/tree/main/labs/cmk12-2026).**
 > Do not edit files here directly — changes will be overwritten on the next sync.
-> Last sync: [`8431eda`](https://github.com/elabit/robotmk-starter/commit/8431eda8e9be63d2fbb3ac7f3a51ad9ee1bc4e57)
+> Last sync: [`53dd526`](https://github.com/elabit/robotmk-starter/commit/53dd526ca6874bae73595ed79f738b9f173a6e5f)
 
 ---
