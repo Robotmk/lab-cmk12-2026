@@ -59,6 +59,6 @@ Also try the other [RF example suites](https://github.com/elabit/robotmk-starter
 >
 > **This repository is automatically synced from [elabit/robotmk-starter](https://github.com/elabit/robotmk-starter/tree/main/labs/cmk12-2026).**
 > Do not edit files here directly — changes will be overwritten on the next sync.
-> Last sync: [`53dd526`](https://github.com/elabit/robotmk-starter/commit/53dd526ca6874bae73595ed79f738b9f173a6e5f)
+> Last sync: [`26df82b`](https://github.com/elabit/robotmk-starter/commit/26df82b0eb33607b86bd66ca8f17145a962c83b0)
 
 ---
